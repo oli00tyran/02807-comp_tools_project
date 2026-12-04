@@ -9,8 +9,7 @@ building a MinHash/LSH model, and performing graph analysis.
 - `data/interim/`: intermediate data produced during preprocessing
 - `data/processed/`: cleaned datasets used by later analyses
 - `notebooks/`: numbered analysis workflow
-- `src/`: reusable Python modules
-- `figures/`: generated plots and diagrams
+- `results/`: generated results, plots and diagrams
 
 ## Setup
 
